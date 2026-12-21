@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Personal Market Intelligence</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="theme-color" content="#080d16">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">M</span><div><div class="brand-title">MARKET INTELLIGENCE</div><div class="brand-sub">PERSONAL INVESTMENT DESK</div></div></div>
+    <div class="top-meta"><span id="market-date">데이터 확인 중</span><span class="live-dot"></span><span>PERSONAL APP</span></div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">DAILY MARKET BRIEFING</div>
+      <h1 id="headline">오늘의 시장을 읽는<br>개인 투자 인텔리전스</h1>
+      <p id="executive-summary" class="hero-copy">최신 뉴스와 공시, 리서치 자료를 수집하고 근거 중심으로 정리합니다.</p>
+      <div class="hero-foot"><span id="generated-at">최종 업데이트: -</span><span id="verification-badge" class="status-pill">검증 상태 확인 중</span></div>
+    </section>
+
+    <section class="section watch-section">
+      <div class="section-head"><div><div class="eyebrow">MY WATCHLIST</div><h2>내 관심 종목</h2></div><span class="section-note">종목을 눌러 상세 분석</span></div>
+      <form id="add-symbol-form" class="add-symbol-form"><input id="symbol-input" maxlength="20" placeholder="종목코드 또는 티커 입력 (예: 005930, NVDA, SMH)" autocomplete="off"><button type="submit">종목 추가</button></form>
+      <div id="my-watchlist" class="watchlist-grid"><div class="empty">관심 종목을 불러오는 중입니다.</div></div>
+    </section>
+
+    <section id="stock-detail" class="section panel stock-detail" hidden></section>
+
+    <section class="section">
+      <div class="section-head"><div><div class="eyebrow">MARKET PULSE</div><h2>글로벌 시장 지표</h2></div><span class="section-note">출처: Yahoo Finance · 참고용 지표</span></div>
+      <div id="market-grid" class="market-grid"><div class="empty">시장 데이터를 불러오는 중입니다.</div></div>
+    </section>
+
+    <section class="feature-grid">
+      <article class="panel report-panel">
+        <div class="section-head"><div><div class="eyebrow">TODAY'S INSIGHT</div><h2>오늘의 핵심 브리핑</h2></div><span class="number-tag">01</span></div>
+        <div id="market-overview" class="body-copy">리포트를 불러오는 중입니다.</div>
+        <div id="key-themes" class="theme-list"></div>
+      </article>
+      <article class="panel verify-panel">
+        <div class="section-head"><div><div class="eyebrow">FACT CHECK</div><h2>팩트체크 현황</h2></div><span class="number-tag">02</span></div>
+        <div class="verify-numbers">
+          <div><strong id="verified-count">-</strong><span>검증 완료</span></div>
+          <div><strong id="review-count">-</strong><span>추가 확인</span></div>
+          <div><strong id="conflict-count">-</strong><span>상충 정보</span></div>
+        </div>
+        <div id="verification-list" class="verification-list"></div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><div class="eyebrow">WATCHLIST</div><h2>관심 종목 모니터링</h2></div><span class="section-note">AI 리포트 기준 관심 종목</span></div>
+      <div id="watchlist-grid" class="watchlist-grid"><div class="empty">관심 종목 데이터를 불러오는 중입니다.</div></div>
+      <div id="watchlist-notes" class="watchlist-notes"></div>
+    </section>
+
+    <section class="section two-col">
+      <article class="panel">
+        <div class="section-head"><div><div class="eyebrow">MACRO WATCH</div><h2>거시 변수 모니터링</h2></div><span class="number-tag">07</span></div>
+        <div id="macro-watch" class="macro-list"></div>
+      </article>
+      <article class="panel">
+        <div class="section-head"><div><div class="eyebrow">RISK CONTROL</div><h2>리스크 체크리스트</h2></div><span class="number-tag">08</span></div>
+        <ul id="risk-list" class="check-list"></ul>
+      </article>
+    </section>
+
+    <section class="section two-col">
+      <article class="panel">
+        <div class="section-head"><div><div class="eyebrow">NEWS FLOW</div><h2>주요 뉴스</h2></div><span class="number-tag">03</span></div>
+        <div id="news-list" class="feed-list"></div>
+      </article>
+      <article class="panel">
+        <div class="section-head"><div><div class="eyebrow">DISCLOSURES</div><h2>전자공시</h2></div><span class="number-tag">04</span></div>
+        <div id="filing-list" class="feed-list"></div>
+      </article>
+    </section>
+
+    <section class="section two-col">
+      <article class="panel">
+        <div class="section-head"><div><div class="eyebrow">BROKER RESEARCH</div><h2>증권사 리포트</h2></div><span class="number-tag">05</span></div>
+        <div id="research-list" class="feed-list"></div>
+      </article>
+      <article class="panel">
+        <div class="section-head"><div><div class="eyebrow">NEXT SESSION</div><h2>다음 거래일 체크리스트</h2></div><span class="number-tag">06</span></div>
+        <ul id="next-session" class="check-list"></ul>
+      </article>
+    </section>
+
+    <section class="section panel agent-panel">
+      <div class="section-head"><div><div class="eyebrow">AGENT CONTROL TOWER</div><h2>AI Agent 모니터링</h2></div><span class="number-tag">00</span></div>
+      <div id="agent-status" class="agent-grid"></div>
+      <div class="disclaimer" id="disclaimer"></div>
+    </section>
+  </main>
+  <footer><span>PERSONAL MARKET INTELLIGENCE</span><span>Research workflow · Evidence first</span></footer>
+  <script src="./assets/app.js" defer></script>
+  <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
+</body>
+</html>

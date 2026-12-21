@@ -1,0 +1,17 @@
+{
+  "generated_at": null,
+  "date": "초기 배포",
+  "report": {
+    "headline": "나만의 투자 인텔리전스 대시보드",
+    "executive_summary": "GitHub Actions와 Gemini API를 설정하면 매일 뉴스·공시·리서치 데이터를 수집하고 근거 중심으로 정리합니다.",
+    "market_overview": "초기 화면입니다. GitHub 저장소의 Actions Secrets를 설정한 뒤 Actions 탭에서 Daily market intelligence를 실행하십시오.",
+    "key_themes": [], "macro_watch": [], "watchlist_notes": [],
+    "risk_checklist": [], "next_session_plan": [],
+    "limitations": "초기 설치 단계"
+  },
+  "verification": {"verified_count": 0, "review_count": 0, "conflict_count": 0, "verifications": []},
+  "market": {"quotes": [], "watchlist": []},
+  "news": [], "filings": [], "broker_reports": [], "sources": [],
+  "agent_status": [{"agent":"설치 상태","status":"skipped","detail":"API 키 설정 후 실행하십시오."}],
+  "disclaimer": "AI가 생성한 요약은 오류가 있을 수 있습니다. 투자 판단 전 반드시 원문과 공식 자료를 확인하십시오."
+}

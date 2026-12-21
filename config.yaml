@@ -1,0 +1,65 @@
+timezone: Asia/Seoul
+site_title: "PERSONAL MARKET INTELLIGENCE"
+
+news:
+  queries:
+    - "한국 증시 코스피 코스닥"
+    - "미국 증시 연준 금리 국채 달러"
+    - "반도체 AI 데이터센터 실적"
+    - "국내 기업 공시 실적 배당 자사주"
+  google_news_rss: true
+  max_items_per_query: 12
+
+broker_reports:
+  # 공개 RSS 주소 또는 증권사 리서치 자료실의 공식 RSS만 입력하세요.
+  # 로그인/유료벽 우회, 무단 대량 다운로드, PDF 원문 재게시 기능은 제공하지 않습니다.
+  rss_feeds: []
+  # 예: - name: "증권사 리서치 센터" 
+  #       url: "https://example.com/research/rss.xml"
+
+market:
+  symbols:
+    - name: "KOSPI"
+      symbol: "^KS11"
+      currency: "KRW"
+    - name: "KOSDAQ"
+      symbol: "^KQ11"
+      currency: "KRW"
+    - name: "S&P 500"
+      symbol: "^GSPC"
+      currency: "USD"
+    - name: "NASDAQ Composite"
+      symbol: "^IXIC"
+      currency: "USD"
+    - name: "Dow Jones"
+      symbol: "^DJI"
+      currency: "USD"
+    - name: "USD/KRW"
+      symbol: "KRW=X"
+      currency: "KRW"
+    - name: "Gold"
+      symbol: "GC=F"
+      currency: "USD"
+    - name: "WTI Crude"
+      symbol: "CL=F"
+      currency: "USD"
+
+watchlist:
+  - name: "삼성전자"
+    symbol: "005930.KS"
+  - name: "SK하이닉스"
+    symbol: "000660.KS"
+  - name: "현대차"
+    symbol: "005380.KS"
+  - name: "NAVER"
+    symbol: "035420.KS"
+  - name: "삼성전자우"
+    symbol: "005935.KS"
+
+pipeline:
+  max_evidence_items: 55
+  max_text_chars_per_item: 1800
+  max_claims: 25
+  max_news_display: 12
+  max_filings_display: 10
+  max_reports_display: 8

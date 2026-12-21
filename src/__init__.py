@@ -1,0 +1,1 @@
+"""Personal market intelligence pipeline."""
